@@ -1,0 +1,11 @@
+{
+  "name": "xavix-video-pack",
+  "owner": { "name": "XAVIX AI", "url": "https://xavixai.com" },
+  "plugins": [
+    {
+      "name": "xavix-video-pack",
+      "source": "./",
+      "description": "Professional video editing skills for Claude Code by XAVIX AI."
+    }
+  ]
+}

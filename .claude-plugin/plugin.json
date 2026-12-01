@@ -1,0 +1,10 @@
+{
+  "name": "xavix-video-pack",
+  "version": "1.0.0",
+  "description": "Eight skills that take Claude's video editing from ordinary to professional: script and scene breakdown, footage library, EDL/timecode planning, FFmpeg reel automation, branded motion with HyperFrames, color grading, a quality scorecard, and the Pro Edit Standard pipeline.",
+  "author": { "name": "XAVIX AI", "url": "https://xavixai.com" },
+  "homepage": "https://xavixai.com/ar/guide/claude-video-editing",
+  "repository": "https://github.com/popr4biatube-star/xavix-video-pack",
+  "license": "MIT",
+  "keywords": ["video", "video-editing", "reels", "ffmpeg", "hyperframes", "remotion", "color-grading", "arabic", "claude-code-skills"]
+}
